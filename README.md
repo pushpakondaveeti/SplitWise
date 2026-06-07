@@ -127,3 +127,5 @@ Verify the application features by running through the following checklist:
 - [ ] Verify the modal opens pre-filled with Alice paying Bob `$5.00`.
 - [ ] Click **Settle Up** to record the payment.
 - [ ] Verify that both Alice and Bob's balances return to **settled** or `$0.00` in the panel, and the transaction is logged under the **Settlements** tab.
+URL:
+aesthetic-kheer-482914.netlify.app
