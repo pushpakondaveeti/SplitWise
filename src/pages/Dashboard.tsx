@@ -96,7 +96,7 @@ export const Dashboard: React.FC = () => {
       // 3. Fetch all expenses for these groups
       const { data: allExpenses, error: allExpensesError } = await supabase
         .from('expenses')
-        .select('*, payer_profile:profiles(*), splits:expense_splits(*, user_profile:profiles(*))')
+        .select('*, payer_profile:profiles!paid_by(*), splits:expense_splits(*, user_profile:profiles!user_id(*))')
         .in('group_id', groupIds);
 
       if (allExpensesError) throw allExpensesError;
@@ -104,7 +104,7 @@ export const Dashboard: React.FC = () => {
       // 4. Fetch all settlements for these groups
       const { data: allSettlements, error: allSettlementsError } = await supabase
         .from('settlements')
-        .select('*, payer_profile:profiles(*), payee_profile:profiles(*)')
+        .select('*, payer_profile:profiles!from_user(*), payee_profile:profiles!to_user(*)')
         .in('group_id', groupIds);
 
       if (allSettlementsError) throw allSettlementsError;
