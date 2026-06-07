@@ -1,4 +1,4 @@
-# SplitWise ✨
+# Splitwise ✨
 
 A production-quality MVP expense splitting web application featuring a premium, responsive glassmorphism user interface. Built with **React**, **Vite**, **TypeScript**, and **Tailwind CSS**, fully integrated with **Supabase** for Authentication, PostgreSQL Database (Row Level Security), and File Storage.
 

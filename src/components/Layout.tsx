@@ -62,7 +62,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               </span>
             </div>
             <span className="text-xl font-bold tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">
-              SplitWise
+              Splitwise
             </span>
           </div>
 
@@ -185,7 +185,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
       {/* Elegant minimalist footer */}
       <footer className="w-full border-t border-white/5 py-4 text-center text-xs text-slate-600">
-        &copy; {new Date().getFullYear()} SplitWise. Beautifully splitting expenses.
+        &copy; {new Date().getFullYear()} Splitwise. Beautifully splitting expenses.
       </footer>
     </div>
   );
